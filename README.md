@@ -1,3 +1,5 @@
+![AgentPulse: scores every step of a multi-agent LLM system](docs/banner.jpg)
+
 # AgentPulse
 
 A lightweight, self-hostable observability SDK for continuous grounding-risk and drift monitoring in multi-agent LLM systems.
@@ -15,6 +17,8 @@ Existing LLM observability tools trace tokens, latency, and cost well, but treat
 **State of the project (2026-10-27):** a research prototype, version 0.1.0, ready for a demo and a viva rather than for production. It is one M.Tech project by one student, running on one small Azure VM. The limits are in "Known limits" below, in [`SESSION_HANDOFF.md`](SESSION_HANDOFF.md) section 29.12.3 and in each report. Where to start: [`DEMO_GUIDE.md`](DEMO_GUIDE.md) (the five-minute demo of the live chat), [`CODE_WALKTHROUGH.md`](CODE_WALKTHROUGH.md) (a guided tour of the code) and [`SESSION_HANDOFF.md`](SESSION_HANDOFF.md) (the full history, newest state in section 29).
 
 ## What works live
+
+![The RAG Live tab: a chat answer with its verifier verdict, next to the grounding score for that turn](presentation/viva/assets/live_rag.jpg)
 
 Checked from outside on 2026-10-27 (`docs/E2E_TEST_2026-10-27.md` has the evidence, request by request):
 
